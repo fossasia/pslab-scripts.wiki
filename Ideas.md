@@ -1,4 +1,4 @@
-Here you find Google Summer of Code Ideas for the Pocket Science Lab Project
+Here you find Google Summer of Code Ideas for the Pocket Science Lab Project. This list is being expanded over the upcoming days. If you would like to propose your own project, we would be happy to review it. Also look through our PSLab repos and check out the open issues.
 
 ## Improve the Android Science App for PSLab Experiments
 
