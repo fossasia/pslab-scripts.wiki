@@ -1,6 +1,4 @@
-Welcome to the Pocket Science Lab wiki!
-
-Here you find ideas for the Pocket Science Lab Project
+Here you find Google Summer of Code Ideas for the Pocket Science Lab Project
 
 ## Improve the Android Science App for PSLab Experiments
 
