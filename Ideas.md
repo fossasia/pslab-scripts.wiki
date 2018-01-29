@@ -61,3 +61,16 @@ This implementation will enhance the device usability as there is no need to ins
 Repository: https://github.com/fossasia/pslab
 
 Website: http://pslab.fossasia.org
+
+
+## Improve the PSLab-Remote Platform
+
+A virtual lab interface gives students remote access to equipment in laboratories via Internet without having to be physically present near the equipment. The idea is that lab experiments can be made accessible to a larger audience which may not have the resources to set up the experiment at their place. Another use-case scenario is that the experiment setup must be placed at a specific location which may not be habitable.
+
+The PSLab capabilities can be increased significantly by setting up a framework that allows remote data acquisition and control. It can then be deployed in various test and measurement scenarios such as an interactive environment monitoring station.
+
+The project has already started in [pslab-remote](https://github.com/fossasia/pslab-remote) repository with a Python Flask backend. This idea is to improve its functionalities and add the experiments and functions available in the desktop and Android applications to the PSLab-remote.
+
+Repository: https://github.com/fossasia/pslab-remote
+
+Website: http://pslab.fossasia.org
